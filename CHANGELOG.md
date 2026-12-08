@@ -1,6 +1,20 @@
 # Spese ricorrenti — Novità / What's new
 Storico delle versioni, dalla più recente. / Version history, newest first.
 
+## 1.6 — 2026-12-08
+
+**Chiedi le tue spese alle app AI (Mac).**
+- Nuovo **connettore per le app AI**: collega Spese ricorrenti a **Claude** con un clic (Strumenti › Assistenti AI) e chiedi «quanto spendo in abbonamenti?», «cosa mi addebitano questa settimana?», «come cambiano le spese nei prossimi mesi?».
+- Può anche **aggiungere, modificare, disdire e riattivare** le spese su tua richiesta. Prima di ogni modifica salva una copia di backup; se il nome è ambiguo chiede quale voce intendi.
+- I numeri sono calcolati dall'app, non inventati dall'AI. L'app AI usa i dati solo quando glielo chiedi.
+- Funziona anche con le altre app che accettano connettori MCP locali sul Mac (ChatGPT per Mac, Codex, Cursor, LM Studio…): Strumenti › Assistenti AI › «Altre app AI…» copia le impostazioni.
+
+*English* — **Ask your AI apps about your expenses (Mac).**
+- New **AI connector**: link Spese ricorrenti to **Claude** in one click (Tools › AI assistants) and ask «how much do I spend on subscriptions?», «what will be charged this week?».
+- It can also **add, edit, cancel and resume** expenses when you ask. A backup copy is saved before every change.
+- Numbers are calculated by the app, not made up by the AI.
+- Also works with other apps that accept local MCP connectors on the Mac (ChatGPT for Mac, Codex, Cursor, LM Studio…).
+
 ## 1.5 — 2026-11-20
 
 **Widget per Mac e iPhone e tema «Vice».**
