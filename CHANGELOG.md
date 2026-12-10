@@ -1,6 +1,20 @@
 # Spese ricorrenti — Novità / What's new
 Storico delle versioni, dalla più recente. / Version history, newest first.
 
+## 1.7 — 2026-12-10
+
+**Nuovo aspetto «Semplice», con grafici, e iPhone Fold.**
+- Nuovo stile **«Semplice»** (ora predefinito): la Home ha quattro blocchi. Il mese, con una **ciambella per categoria** e le barre di ogni categoria; l'**andamento** di 12 mesi a barre colorate per categoria (tocca un mese per vederlo); i **prossimi addebiti**; **dove vanno i soldi**, con le spese che pesano di più. Tocca una voce per il dettaglio.
+- Gli stili Nuovo, Moderno e Classico restano in Strumenti › Aspetto.
+- **iPhone Fold e iPad**: da chiuso una colonna, da aperto due colonne con il dettaglio in un pannello laterale; in orizzontale il layout del Mac.
+- **Apertura più fluida**: quando apri o chiudi il Fold, o ruoti lo schermo, la pagina sfuma e si ricompone con un movimento morbido (si spegne con «Riduci movimento»).
+
+*English* — **New «Simple» look with charts, and iPhone Fold.**
+- New **«Semplice»** style (now the default): four blocks on Home: the month with a **category donut** and bars; a 12‑month **trend** with bars stacked by category (tap a month to see it); **upcoming charges**; **where the money goes**. Tap an item for details.
+- Nuovo, Moderno and Classico remain in Tools › Appearance.
+- **iPhone Fold and iPad**: one column when folded, two columns with a side detail panel when unfolded; landscape uses the Mac layout.
+- **Smoother unfolding**: when you unfold, fold or rotate, the page fades and recomposes smoothly (off with «Reduce Motion»).
+
 ## 1.6 — 2026-12-08
 
 **Chiedi le tue spese alle app AI (Mac).**
